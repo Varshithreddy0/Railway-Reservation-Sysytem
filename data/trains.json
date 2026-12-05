@@ -1,0 +1,132 @@
+[
+    {
+        "arrivalTime": "08:15",
+        "departureTime": "16:00",
+        "destination": "Mumbai",
+        "seatsAvailable": 45,
+        "source": "Delhi",
+        "totalSeats": 120,
+        "trainName": "Rajdhani Express",
+        "trainNumber": "12951"
+    },
+    {
+        "arrivalTime": "09:45",
+        "departureTime": "10:30",
+        "destination": "Kolkata",
+        "seatsAvailable": 59,
+        "source": "Delhi",
+        "totalSeats": 100,
+        "trainName": "Duronto Express",
+        "trainNumber": "12259"
+    },
+    {
+        "arrivalTime": "07:40",
+        "departureTime": "22:30",
+        "destination": "Chennai",
+        "seatsAvailable": 9,
+        "source": "Delhi",
+        "totalSeats": 150,
+        "trainName": "Tamil Nadu Express",
+        "trainNumber": "12621"
+    },
+    {
+        "arrivalTime": "09:00",
+        "departureTime": "06:00",
+        "destination": "Pune",
+        "seatsAvailable": 80,
+        "source": "Mumbai",
+        "totalSeats": 80,
+        "trainName": "Shatabdi Express",
+        "trainNumber": "12002"
+    },
+    {
+        "arrivalTime": "05:30",
+        "departureTime": "23:45",
+        "destination": "Chennai",
+        "seatsAvailable": 0,
+        "source": "Kolkata",
+        "totalSeats": 110,
+        "trainName": "Howrah Chennai Mail",
+        "trainNumber": "12839"
+    },
+    {
+        "arrivalTime": "06:30",
+        "departureTime": "19:15",
+        "destination": "Delhi",
+        "seatsAvailable": 72,
+        "source": "Chennai",
+        "totalSeats": 140,
+        "trainName": "Grand Trunk Express",
+        "trainNumber": "12615"
+    },
+    {
+        "arrivalTime": "03:25",
+        "departureTime": "07:50",
+        "destination": "Delhi",
+        "seatsAvailable": 41,
+        "source": "Hyderabad",
+        "totalSeats": 80,
+        "trainName": "Vande Bharat Express",
+        "trainNumber": "21175"
+    },
+    {
+        "arrivalTime": "05:30",
+        "departureTime": "07:10",
+        "destination": "Bangalore",
+        "seatsAvailable": 111,
+        "source": "Hyderabad",
+        "totalSeats": 140,
+        "trainName": "Vande Bharat Express",
+        "trainNumber": "12533"
+    },
+    {
+        "arrivalTime": "23:15",
+        "departureTime": "13:50",
+        "destination": "Chennai",
+        "seatsAvailable": 58,
+        "source": "Hyderabad",
+        "totalSeats": 100,
+        "trainName": "Rajdhani Express",
+        "trainNumber": "22819"
+    },
+    {
+        "arrivalTime": "07:15",
+        "departureTime": "01:35",
+        "destination": "Nagpur",
+        "seatsAvailable": 29,
+        "source": "Pune",
+        "totalSeats": 100,
+        "trainName": "Superfast Express",
+        "trainNumber": "16268"
+    },
+    {
+        "arrivalTime": "06:30",
+        "departureTime": "00:50",
+        "destination": "Mumbai",
+        "seatsAvailable": 74,
+        "source": "Jaipur",
+        "totalSeats": 150,
+        "trainName": "Double Decker Express",
+        "trainNumber": "13653"
+    },
+    {
+        "arrivalTime": "16:30",
+        "departureTime": "11:50",
+        "destination": "Delhi",
+        "seatsAvailable": 113,
+        "source": "Lucknow",
+        "totalSeats": 120,
+        "trainName": "Garib Rath",
+        "trainNumber": "14574"
+    },
+    {
+        "arrivalTime": "08:00",
+        "departureTime": "05:45",
+        "destination": "Delhi",
+        "seatsAvailable": 30,
+        "source": "Varanasi",
+        "totalSeats": 130,
+        "trainName": "SF Express",
+        "trainNumber": "14280"
+    }
+]

@@ -1,0 +1,3 @@
+C:\msys64\ucrt64\bin\cmake.exe -E rm -f CMakeFiles\railway_server.dir/objects.a
+C:\msys64\ucrt64\bin\ar.exe qc CMakeFiles\railway_server.dir/objects.a @CMakeFiles\railway_server.dir\objects1.rsp
+C:\msys64\ucrt64\bin\c++.exe -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles\railway_server.dir/objects.a -Wl,--no-whole-archive -o railway_server.exe -Wl,--out-implib,librailway_server.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\railway_server.dir\linkLibs.rsp

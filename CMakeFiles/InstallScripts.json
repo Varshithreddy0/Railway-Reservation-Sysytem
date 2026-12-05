@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/burij/Downloads/RailwayReservation/RailwayReservation/build/cmake_install.cmake",
+		"C:/Users/burij/Downloads/RailwayReservation/RailwayReservation/build/_deps/crow-build/cmake_install.cmake",
+		"C:/Users/burij/Downloads/RailwayReservation/RailwayReservation/build/_deps/json-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

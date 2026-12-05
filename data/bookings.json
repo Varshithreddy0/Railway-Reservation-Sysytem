@@ -1,0 +1,82 @@
+[
+    {
+        "bookingId": "BKG1784208970955",
+        "journeyDate": "2026-07-16",
+        "passenger": {
+            "age": 19,
+            "gender": "Male",
+            "name": "mani",
+            "phone": "9492224578"
+        },
+        "passengerId": "PSGR1784208970955",
+        "status": "Confirmed",
+        "train": {
+            "arrivalTime": "16:30",
+            "departureTime": "11:50",
+            "destination": "Delhi",
+            "source": "Lucknow",
+            "trainName": "Garib Rath",
+            "trainNumber": "14574"
+        }
+    },
+    {
+        "bookingId": "BKG1784209022363",
+        "journeyDate": "2026-07-17",
+        "passenger": {
+            "age": 19,
+            "gender": "Male",
+            "name": "jagadeesh",
+            "phone": "654984946498"
+        },
+        "passengerId": "PSGR1784209022363",
+        "status": "Confirmed",
+        "train": {
+            "arrivalTime": "09:45",
+            "departureTime": "10:30",
+            "destination": "Kolkata",
+            "source": "Delhi",
+            "trainName": "Duronto Express",
+            "trainNumber": "12259"
+        }
+    },
+    {
+        "bookingId": "BKG1784209058408",
+        "journeyDate": "2026-07-16",
+        "passenger": {
+            "age": 19,
+            "gender": "Male",
+            "name": "Vamsi",
+            "phone": "9492224578"
+        },
+        "passengerId": "PSGR1784209058408",
+        "status": "Confirmed",
+        "train": {
+            "arrivalTime": "03:25",
+            "departureTime": "07:50",
+            "destination": "Delhi",
+            "source": "Hyderabad",
+            "trainName": "Vande Bharat Express",
+            "trainNumber": "21175"
+        }
+    },
+    {
+        "bookingId": "BKG1784209138278",
+        "journeyDate": "2026-07-18",
+        "passenger": {
+            "age": 32,
+            "gender": "Male",
+            "name": "Satya",
+            "phone": "9492224578"
+        },
+        "passengerId": "PSGR1784209138278",
+        "status": "Confirmed",
+        "train": {
+            "arrivalTime": "07:40",
+            "departureTime": "22:30",
+            "destination": "Chennai",
+            "source": "Delhi",
+            "trainName": "Tamil Nadu Express",
+            "trainNumber": "12621"
+        }
+    }
+]

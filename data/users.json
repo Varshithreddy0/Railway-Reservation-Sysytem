@@ -1,0 +1,26 @@
+[
+    {
+        "username": "admin",
+        "password": "admin123",
+        "name": "Administrator",
+        "age": 35,
+        "gender": "N/A",
+        "phone": "9999999999"
+    },
+    {
+        "username": "guest",
+        "password": "guest123",
+        "name": "Guest User",
+        "age": 25,
+        "gender": "N/A",
+        "phone": "8888888888"
+    },
+    {
+        "username": "Jagadeesh",
+        "password": "mani123",
+        "name": "Jagadeesh",
+        "age": 18,
+        "gender": "Male",
+        "phone": "7032537610"
+    }
+]
